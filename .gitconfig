@@ -1,0 +1,6 @@
+[user]
+	name = Valeria Alvarez
+	email = valeriaalvarez19@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
